@@ -1,0 +1,9 @@
+{
+  "name": "tapisatlas-api",
+  "version": "1.0.0",
+  "description": "Tapis Atlas — API Stripe + Resend",
+  "dependencies": {
+    "stripe": "^14.0.0",
+    "resend": "^3.0.0"
+  }
+}
